@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ASG1 Painting</title>
+</head>
+
+<body onload="main()">
+  <canvas id="webgl" width="400" height="400">
+    Please use a browser that supports canvas.
+  </canvas>
+  <p>
+  Name: Bay en Wang<br>
+  Email: baewang@ucsc.edu<br>
+  Notes to Grader: Draw Picture draws a heart using triangle fan; initials BW in bottom-right.
+  </p>
+
+
+  <div style="margin-top:10px;">
+    <button onclick="clearCanvas()">Clear</button>
+    <button onclick="setPointMode()">Points</button>
+    <button onclick="setTriangleMode()">Triangles</button>
+    <button onclick="setCircleMode()">Circles</button>
+    <button onclick="drawMyPicture()">Draw Picture</button>
+  </div>
+
+  <div style="margin-top:10px;">
+    R <input type="range" id="red" min="0" max="100" value="100">
+    G <input type="range" id="green" min="0" max="100" value="100">
+    B <input type="range" id="blue" min="0" max="100" value="100">
+  </div>
+
+  <div style="margin-top:10px;">
+    Size <input type="range" id="size" min="1" max="40" value="10">
+    Segments <input type="range" id="segments" min="3" max="30" value="10">
+  </div>
+  <script src="lib/webgl-utils.js"></script>
+  <script src="lib/webgl-debug.js"></script>
+  <script src="lib/cuon-utils.js"></script>
+  <script src="lib/cuon-matrix.js"></script>
+
+  <script src="asg1.js"></script>
+</body>
+</html>
+
